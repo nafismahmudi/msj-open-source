@@ -1,0 +1,77 @@
+name: Import 500 AI Agents Projects
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout destination
+        uses: actions/checkout@v4
+        with:
+          ref: import/500-ai-agents-projects
+          path: destination
+
+      - name: Checkout source mirror
+        uses: actions/checkout@v4
+        with:
+          repository: nafismahmudi/msj-github-vault
+          ref: main
+          path: source-vault
+          sparse-checkout: |
+            500-AI-Agents-Projects
+          sparse-checkout-cone-mode: true
+
+      - name: Copy project and preserve original license
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p destination/500-AI-Agents-Projects
+          rsync -a --delete source-vault/500-AI-Agents-Projects/ destination/500-AI-Agents-Projects/
+          cat > destination/500-AI-Agents-Projects/MSJ-COPYRIGHT-AND-ATTRIBUTION.md <<'EOF'
+          # MSJ Copyright, Source Attribution & Licensing Notice
+
+          This directory contains a curated copy of **500-AI-Agents-Projects**.
+
+          ## Original source
+          - Project: 500-AI-Agents-Projects
+          - Original author / copyright holder: ashishpatel26
+          - Original repository: https://github.com/ashishpatel26/500-AI-Agents-Projects
+          - Source mirror: https://github.com/nafismahmudi/msj-github-vault/tree/main/500-AI-Agents-Projects
+          - Original license: MIT License
+          - Original copyright notice: Copyright (c) 2025 ashishpatel26
+
+          The original LICENSE file is retained without replacement. All use and distribution of upstream material remain subject to its original MIT License and attribution requirements.
+
+          ## MSJ contribution
+          MSJ / Asep Nafis Mahmudi is responsible for collection, curation, integration, documentation additions, and independently authored modifications explicitly made by MSJ.
+
+          Copyright © 2026 Asep Nafis Mahmudi / MSJ applies only to original MSJ-authored additions and modifications, not upstream materials. No ownership of upstream code, documentation, artwork, or third-party contributions is claimed. File-level notices remain in force.
+          EOF
+          cat > destination/500-AI-Agents-Projects/MSJ-ORIGINAL-WORKS-LICENSE.md <<'EOF'
+          # MSJ License for Original Contributions Only
+
+          Copyright © 2026 Asep Nafis Mahmudi / MSJ.
+
+          This notice applies only to material newly authored by Asep Nafis Mahmudi / MSJ and clearly identified as an MSJ original contribution.
+
+          It does not replace, modify, or relicense upstream 500-AI-Agents-Projects material or third-party content. Third-party files remain under their respective licenses. For upstream material, see LICENSE (MIT License; Copyright (c) 2025 ashishpatel26) and MSJ-COPYRIGHT-AND-ATTRIBUTION.md.
+
+          Unless a separate written license is provided for a specific MSJ original contribution, no permission is granted to use, copy, modify, or distribute those MSJ original contributions beyond rights required by applicable law.
+          EOF
+      - name: Commit and push
+        working-directory: destination
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 500-AI-Agents-Projects
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "Import 500-AI-Agents-Projects with original license and MSJ credit"
+          git push origin HEAD:import/500-ai-agents-projects
