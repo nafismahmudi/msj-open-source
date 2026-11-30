@@ -1,0 +1,29 @@
+schema_version: 1
+catalog_kind: upstream_reference_inventory
+source:
+  repository: ashishpatel26/500-AI-Agents-Projects
+  commit: e48f78ccf182746d4f01e2093fe2ccd884269656
+  url: https://github.com/ashishpatel26/500-AI-Agents-Projects
+notice: "Reference inventory only. None of these records claims an MSJ implementation."
+items:
+  - {id: SRC-AGENT-001, number: 1, name: Web Research Agent, framework: LangGraph, domain: Research}
+  - {id: SRC-AGENT-002, number: 2, name: Code Review Agent, framework: LangChain, domain: Software Development}
+  - {id: SRC-AGENT-003, number: 3, name: PDF Q&A Agent, framework: LlamaIndex, domain: Research}
+  - {id: SRC-AGENT-004, number: 4, name: SQL Query Agent, framework: LangChain, domain: Data}
+  - {id: SRC-AGENT-005, number: 5, name: Email Drafting Agent, framework: CrewAI, domain: Communication}
+  - {id: SRC-AGENT-006, number: 6, name: News Summarizer Agent, framework: LangChain, domain: Media}
+  - {id: SRC-AGENT-007, number: 7, name: GitHub Issue Triager, framework: LangGraph, domain: DevOps}
+  - {id: SRC-AGENT-008, number: 8, name: Data Analysis Agent, framework: LangChain, domain: Analytics}
+  - {id: SRC-AGENT-009, number: 9, name: Resume Parser Agent, framework: LangChain, domain: Human Resources}
+  - {id: SRC-AGENT-010, number: 10, name: Meeting Notes Agent, framework: LangChain, domain: Productivity}
+  - {id: SRC-AGENT-011, number: 11, name: Stock Research Agent, framework: LangChain, domain: Finance}
+  - {id: SRC-AGENT-012, number: 12, name: Travel Planner Agent, framework: CrewAI, domain: Travel}
+  - {id: SRC-AGENT-013, number: 13, name: Customer Support Agent, framework: LangGraph, domain: Customer Service}
+  - {id: SRC-AGENT-014, number: 14, name: Social Media Content Agent, framework: CrewAI, domain: Marketing}
+  - {id: SRC-AGENT-015, number: 15, name: Unit Test Generator Agent, framework: LangChain, domain: Software Development}
+  - {id: SRC-AGENT-016, number: 16, name: Documentation Writer Agent, framework: LangChain, domain: Software Development}
+  - {id: SRC-AGENT-017, number: 17, name: Recipe Recommendation Agent, framework: LangChain, domain: Food}
+  - {id: SRC-AGENT-018, number: 18, name: Job Application Agent, framework: CrewAI, domain: Human Resources}
+  - {id: SRC-AGENT-019, number: 19, name: Competitive Analysis Agent, framework: LangGraph, domain: Business}
+  - {id: SRC-AGENT-020, number: 20, name: Multi-Agent Debate System, framework: LangChain, domain: Research}
+  - {id: SRC-AGENT-021, number: 21, name: PII Sanitization Agent, framework: "To be verified from source metadata", domain: Privacy and Compliance}
