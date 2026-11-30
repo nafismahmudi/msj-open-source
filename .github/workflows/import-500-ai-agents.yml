@@ -1,7 +1,9 @@
 name: Import 500 AI Agents Projects
 
 on:
-  workflow_dispatch:
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write
