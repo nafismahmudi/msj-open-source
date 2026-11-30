@@ -1,0 +1,14 @@
+agents:
+  - id: msj.example.knowledge-assistant
+    name: Example Knowledge Assistant
+    description: Demonstration manifest for a read-only knowledge assistant.
+    version: 0.1.0
+    entrypoint: examples.knowledge_assistant:run
+    capabilities:
+      - answer_from_approved_documents
+    required_env: []
+    permissions:
+      - documents.read
+    metadata:
+      status: example
+      execution_enabled: false

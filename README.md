@@ -1,31 +1,22 @@
 # MSJ Open Source
 
-Public repository for original software, tools, AI systems, and digital projects developed and approved by MSJ.
+Public home for original software, AI systems, developer tools, and digital projects created and approved by MSJ.
 
-## Mission
+## Active project
 
-Build and publish original MSJ intellectual work through independent research, clean-room implementation, documented provenance, and responsible open-source governance.
+### MSJ AI Agents Ecosystem
 
-## Development principles
+An independently designed and implemented foundation for registering, describing, validating, and running MSJ AI agents.
 
-- Research public projects for ideas, architecture patterns, workflows, and technical approaches.
-- Implement MSJ projects independently; do not rebrand copied third-party source code.
-- Preserve third-party license and attribution notices whenever any third-party material is legitimately incorporated.
-- Track dependencies, licenses, provenance, security findings, and contributors.
-- Publish only after ownership, licensing, security, and release checks are complete.
+- Project source: [projects/msj-ai-agents-ecosystem](projects/msj-ai-agents-ecosystem/)
+- Project documentation: [Project README](projects/msj-ai-agents-ecosystem/README.md)
+- License: project-specific MIT License; see the project directory.
+- Research provenance: external references are recorded separately in MSJ GitHub Vault.
 
-## Ownership and licensing
+## Publishing principles
 
-Copyright in original contributions belongs to the rights holder established by applicable agreements and law. A repository-level license may only cover material that MSJ has the right to license. Third-party components remain under their respective licenses.
-
-Each project must include:
-- a project-specific LICENSE and copyright statement;
-- a contributor/rights record;
-- a third-party dependency and attribution inventory;
-- a release and security review record.
-
-## Governance
-
-Master Command Center (MCC) is the parent architecture and governance authority. This repository remains independently versioned and maintained.
-
-No project in this repository should be represented as wholly owned by MSJ until authorship, assignments, contributor permissions, and third-party materials have been reviewed and documented.
+- Build original MSJ code; do not relabel third-party code as MSJ work.
+- Record provenance, contributors, dependencies, and licenses.
+- Keep third-party components under their respective licenses.
+- Publish only after ownership, security, and release checks.
+- MCC is the parent governance and registry authority.
