@@ -22,6 +22,10 @@ Publish, maintain, and document approved MSJ open-source work with traceable own
 - Secrets, private user data, third-party code without compatible rights, and unreviewed assets must not be published.
 - Curation notes do not imply ownership, endorsement, or security verification of the upstream project.
 
+## Imported upstream project snapshot
+
+The source tree and text/code files are available directly in [`projects/500-AI-Agents-Projects/`](projects/500-AI-Agents-Projects/). This is an attributed MIT-licensed snapshot; see its `MSJ-IMPORT-PROVENANCE.md` for source commit and import limitations.
+
 ## Featured external project
 
 ### 500 AI Agents Projects
